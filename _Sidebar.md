@@ -1,10 +1,7 @@
-# 📑 Index
-
 ## 📘 TIL (Today I Learned)
 
 <!-- 필요한 만큼 계속 추가 -->
 
----
 
 ## 📕 ADR (Architecture Decision Record)
 
